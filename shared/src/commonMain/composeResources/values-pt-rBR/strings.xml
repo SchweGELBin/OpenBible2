@@ -39,4 +39,27 @@
     <string name="theme_system">Sistema</string>
     <string name="translation">Tradução</string>
     <string name="update">Atualizar</string>
+    <string name="backup">Backup</string>
+    <string name="backup_completed">Backup completo</string>
+    <string name="bookmarks">Favoritos</string>
+    <string name="contact">Contato</string>
+    <string name="documents">Documentos</string>
+    <string name="file">Arquivo</string>
+    <string name="font_size">Tamanho da fonte</string>
+    <string name="horizontal">Horizontal</string>
+    <string name="import_additional">Importar adicional</string>
+    <string name="infinite_scroll">Rolar Infinito</string>
+    <string name="information">Info.</string>
+    <string name="link">Link</string>
+    <string name="menu">Menu</string>
+    <string name="name">Nome</string>
+    <string name="off">Desligar</string>
+    <string name="preferences">Configurações</string>
+    <string name="previous">Anterior</string>
+    <string name="restore">Restaurar</string>
+    <string name="search">Pesquisar</string>
+    <string name="search_for_text">Pesquise por texto</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="verse_of_the_day">Versículo do dia</string>
+    <string name="vertical">Vertical</string>
 </resources>
