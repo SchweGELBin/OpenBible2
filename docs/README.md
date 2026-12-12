@@ -12,11 +12,12 @@
 
 [German](./README_DE.md)
 
-<!-- ../metadata/en-US/short_description.txt -->
+<!-- Metadata ../metadata/en-US/short_description.txt -->
 OpenBible provides the Bible with as little distractions as possible
+<!-- EOF -->
 
 ## Description
-<!-- ../metadata/en-US/full_description.txt -->
+<!-- Metadata ../metadata/en-US/full_description.txt -->
 OpenBible aims to be an open, simple and lightweight application for reading the Bible without any additional inputs. This means that the app contains only the Bible without items like section headings, comments, reading plans or tips.
 
 OpenBible allows you to download the Bible in many different languages and translations. It strives to keep these translations up to date to address formatting or similar issues.
@@ -25,6 +26,7 @@ The app lets you customize your reading experience through color themes, color s
 These settings default to your system preferences to reduce the need for manual adjustments.
 While reading, you can pinch or double click the screen to temporarily change the font size. Additionally, you can select text to copy or share it.
 Your settings, selections and translations are saved and can be backed up for convenience.
+<!-- EOF -->
 
 ## How does it work?
 It is written in [Kotlin Multiplatform](https://kotlinlang.org/multiplatform/) and uses [Material You](https://m3.material.io) as its Design.

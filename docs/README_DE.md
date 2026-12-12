@@ -12,11 +12,12 @@
 
 [English](./README.md)
 
-<!-- ../metadata/de/short_description.txt -->
+<!-- Metadata ../metadata/de/short_description.txt -->
 OpenBible stellt die Bibel möglichst ohne Ablenkungen zur Verfügung
+<!-- EOF -->
 
 ## Beschreibung
-<!-- ../metadata/de/full_description.txt -->
+<!-- Metadata ../metadata/de/full_description.txt -->
 OpenBible ist eine offene, einfache und leichte Applikation zum Lesen der Bibel, ohne zusätzlichen Informationen. Das bedeutet, dass diese App keine Überschriften, Kommentare, Lesepläne oder Tipps enthält.
 
 OpenBible erlaubt das Herunterladen der Bibel in vielen verschiedenen Sprachen und Übersetzungen. Sie versucht diese stets aktuell zu halten, um Formatierungen oder ähnliche Probleme zu lösen.
@@ -25,6 +26,7 @@ Die App lässt einen die Leseerfahrung in Form von Farbthemen, Farbschemas, Text
 Diese Einstellungen sind standartmäßig den Systempräferenzen angepasst, um die Notwendigkeit des manuellen Anpassens zu verringern.
 Beim Lesen kann man die Schriftgröße temporär, durch Wischen mit zwei Fingern oder Doppelklicken, ändern. Zusätzlich kann man den Text auswählen, um ihn zu kopieren oder zu teilen.
 Ihre Einstellungen, Ausgewähltes und Übersetzungen werden gespeichert und können problemlos, lokal gesichert werden.
+<!-- EOF -->
 
 ## Wie funktioniert es?
 Die App ist in [Kotlin Multiplatform](https://kotlinlang.org/multiplatform/) geschrieben und nutzt [Material You](https://m3.material.io) für ihre Gestaltung.
