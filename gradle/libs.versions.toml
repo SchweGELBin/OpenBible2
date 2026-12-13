@@ -1,9 +1,4 @@
 [versions]
-app-compileSdk = "37"
-app-minSdk = "27"
-app-versionCode = "48"
-app-versionName = "3.4.0"
-
 agp = "9.4.1"
 androidx-navigationCompose = "2.10.0"
 compose-material3 = "1.9.0"

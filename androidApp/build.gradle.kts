@@ -5,14 +5,14 @@ plugins {
 
 android {
     namespace = "com.schwegelbin.openbible"
-    compileSdk = libs.versions.app.compileSdk.get().toInt()
+    compileSdk = 37
 
     defaultConfig {
         applicationId = android.namespace
-        minSdk = libs.versions.app.minSdk.get().toInt()
+        minSdk = 27
         targetSdk = android.compileSdk
-        versionCode = libs.versions.app.versionCode.get().toInt()
-        versionName = libs.versions.app.versionName.get()
+        versionCode = 48
+        versionName = "3.4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

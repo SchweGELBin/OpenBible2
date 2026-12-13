@@ -14,8 +14,8 @@ compose.resources {
 kotlin {
     android {
         namespace = "com.schwegelbin.openbible.shared"
-        compileSdk = libs.versions.app.compileSdk.get().toInt()
-        minSdk = libs.versions.app.minSdk.get().toInt()
+        compileSdk = 37
+        minSdk = 27
 
         androidResources {
             enable = true

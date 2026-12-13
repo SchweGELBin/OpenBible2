@@ -34,7 +34,7 @@ jobs:
         args: -vv --latest --strip all
     - name: Create BodyFile
       run: |
-        VERSION_CODE=$(cat gradle/libs.versions.toml| grep app-versionCode | awk '{print $3}' | tr -d '"')
+        VERSION_CODE=$(cat metadata/com.schwegelbin.openbible.yml | grep CurrentVersionCode | awk '{print $2}')
         echo "## General [Changelog](metadata/en-US/changelogs/$VERSION_CODE.txt)" > bodyFile
         cat "metadata/en-US/changelogs/$VERSION_CODE.txt" >> bodyFile
         (echo; echo "---"; echo) >> bodyFile
