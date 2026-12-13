@@ -1,0 +1,8 @@
+Hinzufügen weiterer Bücherabkürzungen für Deep-Links
+
+Aktivieren von Kompilierungsoptimierungen für den Desktop
+
+Aktualisierte Brasilianisch Portugiesische Übersetzung (von Mateus Liberale Gomes)
+Aktualisierte Polnische Übersetzung (von @tmpjx555)
+Aktualisierte Russische Übersetzung (von @Xapitonov)
+Aktualisierte Schwedische Übersetzung (von @bittin)

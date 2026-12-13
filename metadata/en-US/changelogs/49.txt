@@ -1,0 +1,8 @@
+Added more book abbreviations for deep links
+
+Enabled build optimizations for desktop
+
+Updated Brazilian Portuguese translation (by Mateus Liberale Gomes)
+Updated Polish translation (by @tmpjx555)
+Updated Russian translation (by @Xapitonov)
+Updated Swedish translation (by @bittin)

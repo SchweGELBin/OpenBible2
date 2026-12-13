@@ -9,8 +9,8 @@ AuthorEmail: schwegelbin@gmail.com
 AuthorWebSite: https://schwegelbin.github.io/
 
 # Version
-CurrentVersion: 3.4.0
-CurrentVersionCode: 48
+CurrentVersion: 3.5.0
+CurrentVersionCode: 49
 
 # Compilation
 JavaVersion: 21

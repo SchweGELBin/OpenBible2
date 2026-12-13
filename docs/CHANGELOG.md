@@ -1,3 +1,30 @@
+## [3.5.0] - 2026-12-13
+
+### 🚀 Features
+
+- Add more book abbreviations
+
+### 🐛 Bug Fixes
+
+- *(deep link)* Only compare alphanumeral and lowercase
+
+### ⚡ Performance
+
+- Enable build optimization for desktop
+
+### 🌍 Translations
+
+- Update translations of Application (#205)
+- Translate Metadata using Weblate (Swedish) (#207)
+- Translate Metadata using Weblate (Russian) (#215)
+- Translate Application using Weblate (Portuguese (Brazil)) (#220)
+
+### ⚙️ Miscellaneous Tasks
+
+- Create strings cleanup script
+- Create description sync script
+- Create version bump script
+- Disable codeql
 ## [3.4.0] - 2026-09-27
 
 ### 🚀 Features
