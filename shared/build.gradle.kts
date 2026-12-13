@@ -14,7 +14,7 @@ compose.resources {
 kotlin {
     android {
         namespace = "com.schwegelbin.openbible.shared"
-        compileSdk = 37
+        compileSdk { version = release(37) { minorApiLevel = 2 } }
         minSdk = 27
 
         androidResources {

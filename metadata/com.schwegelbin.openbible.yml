@@ -14,8 +14,13 @@ CurrentVersionCode: 48
 
 # Compilation
 JavaVersion: 21
-SdkVersionMin: 27
-SdkVersionTarget: 37
+SdkVersion:
+  Min:
+    Major: 27
+    Minor: 0
+  Target:
+    Major: 37
+    Minor: 2
 
 # AutoUpdate
 AutoUpdateMode: Version %v

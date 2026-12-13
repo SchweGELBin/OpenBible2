@@ -26,8 +26,10 @@ git-cliff -w .. --bump -o ../docs/CHANGELOG.md 2>/dev/null
 
 for file in ../*/build.gradle.kts; do
   [[ -f "$file" ]] || continue
-  sed -i "s/compileSdk = .*/compileSdk = $(yq -e '.SdkVersionTarget' "$metadata")/" "$file"
-  sed -i "s/minSdk = .*/minSdk = $(yq -e '.SdkVersionMin' "$metadata")/" "$file"
+  sed -i "s/compileSdk { version = release(.*) { minorApiLevel = .* } }/compileSdk { version = release($(yq -e '.SdkVersion.Target.Major' "$metadata")) { minorApiLevel = $(yq -e '.SdkVersion.Target.Minor' "$metadata") } }/" "$file"
+  sed -i "s/compileSdk = .*/compileSdk = $(yq -e '.SdkVersion.Target.Major' "$metadata")/" "$file"
+  sed -i "s/compileSdkMinor = .*/compileSdkMinor = $(yq -e '.SdkVersion.Target.Minor' "$metadata")/" "$file"
+  sed -i "s/minSdk = .*/minSdk = $(yq -e '.SdkVersion.Min.Major' "$metadata")/" "$file"
   sed -i "s/packageVersion = .*/packageVersion = $(yq -e '.CurrentVersion' "$metadata")/" "$file"
   sed -i "s/versionCode = .*/versionCode = $(yq -e '.CurrentVersionCode' "$metadata")/" "$file"
   sed -i "s/versionName = .*/versionName = $(yq -e '.CurrentVersion' "$metadata")/" "$file"
