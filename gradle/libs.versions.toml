@@ -7,7 +7,7 @@ compose-multiplatform = "1.13.0"
 kotlin = "2.5.0"
 kotlinx-coroutinesSwing = "1.11.0"
 kotlinx-serializationJson = "1.13.0"
-zip4j = "2.11.6"
+zip4j = "2.12.0"
 
 [libraries]
 androidx-navigationCompose = { group = "org.jetbrains.androidx.navigation", name = "navigation-compose", version.ref = "androidx-navigationCompose" }
