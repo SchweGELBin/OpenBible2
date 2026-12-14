@@ -1,0 +1,8 @@
+Lade till fler bokförkortningar för djuplänkar
+
+Aktiverade byggoptimeringar för skrivbord
+
+Uppdaterad översättning till brasiliansk portugisiska (av Mateus Liberale Gomes)
+Uppdaterad polsk översättning (av @tmpjx555)
+Uppdaterad rysk översättning (av @Xapitonov)
+Uppdaterad svensk översättning (av @bittin)
