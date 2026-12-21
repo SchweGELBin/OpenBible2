@@ -57,7 +57,7 @@ fun getChapter(
         text += if (showVerseNumbers) "${verse.verse} ${verse.text}".trim() + "\n"
         else verse.text.trim() + " "
     }
-    if (text.isNotEmpty()) text = text.dropLast(1)
+    if (text.isNotEmpty()) text = text.dropLast(1).replace(Regex("(?i)<([a-z]+)>(.*?)</?\\1>"), "$2")
     return Triple(bible.translation, bible.books[book].chapters[chapter].name, text)
 }
 
