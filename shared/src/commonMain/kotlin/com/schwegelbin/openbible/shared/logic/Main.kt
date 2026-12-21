@@ -117,10 +117,9 @@ fun restoreBackup(context: Any?, uri: PlatformFile, user: Boolean, onFinished: (
         }
     }
 
-    /* TODO: Restore Preferences
-     * https://github.com/SchweGELBin/OpenBible2/issues/35
-    else { }
-    */
+    // TODO: Restore Preferences
+    // https://github.com/SchweGELBin/OpenBible2/issues/35
+    else onFinished()
 }
 
 fun turnChapter(

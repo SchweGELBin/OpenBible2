@@ -42,7 +42,7 @@ actual fun getView(): Any? = LocalView.current
 actual fun FilePicker(extension: String, launch: Boolean, onFilesSelected: FileSelected) {
     val launcher =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { result ->
-            onFilesSelected(PlatformFile(result))
+            onFilesSelected(result ?.let { PlatformFile(it) })
         }
     val mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(extension)
     LaunchedEffect(launch) {

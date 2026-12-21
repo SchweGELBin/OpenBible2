@@ -216,9 +216,9 @@ fun RestoreButton(label: String, user: Boolean, onFinished: () -> Unit) {
 
     OutlinedButton(onClick = { clicked.value = true }) { Text(label) }
     if (clicked.value) {
-        clicked.value = false
         FilePicker("zip", true) { result ->
             result?.let { restoreBackup(context, it, user, onFinished) }
+            clicked.value = false
         }
     }
 }
