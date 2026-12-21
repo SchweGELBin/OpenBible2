@@ -13,7 +13,7 @@ compose.desktop {
         nativeDistributions {
             licenseFile.set(rootProject.file("LICENSE"))
             packageName = "OpenBible"
-            packageVersion = "3.5.0"
+            packageVersion = "3.5.1"
             targetFormats(TargetFormat.Deb, TargetFormat.Dmg, TargetFormat.Msi)
             linux {
                 appCategory = "EDUCATION"

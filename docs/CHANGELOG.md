@@ -1,3 +1,23 @@
+## [3.5.1] - 2026-12-21
+
+### 🐛 Bug Fixes
+
+- Remove html tags from bible text
+- Restoring files aborting
+
+### ⚡ Performance
+
+- Optimize imports
+
+### 🌍 Translations
+
+- Translate Application using Weblate (German) (#221)
+- Translate Metadata using Weblate (Swedish) (#222)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update experimental class usages to stable syntax
+- Use square brackets for position-based destructuring
 ## [3.5.0] - 2026-12-13
 
 ### 🚀 Features

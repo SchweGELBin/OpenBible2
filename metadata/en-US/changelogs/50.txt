@@ -1,0 +1,5 @@
+Fixed formatting in Young's Literal Translation
+Fixed documents restoring
+
+Updated German translation (by @Kachelkaiser)
+Updated Swedish translation (by @bittin)
