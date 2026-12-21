@@ -1,5 +1,5 @@
 Beheben von Formatierungsfehlern in der Young's Literal Translation
 Beheben des Wiederherstellungsprozesses von Dateien
 
-Updated German translation (by @Kachelkaiser)
-Updated Swedish translation (by @bittin)
+Aktualisierte Deutsche Übersetzung (von @Kachelkaiser)
+Aktualisierte Schwedische Übersetzung (von @bittin)
