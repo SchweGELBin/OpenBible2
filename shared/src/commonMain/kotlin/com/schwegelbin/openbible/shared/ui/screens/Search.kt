@@ -39,7 +39,6 @@ import com.schwegelbin.openbible.shared.resources.search
 import com.schwegelbin.openbible.shared.resources.search_for_text
 import org.jetbrains.compose.resources.stringResource
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SearchScreen(onNavigateToRead: () -> Unit) {
     Scaffold(topBar = {
@@ -124,7 +123,7 @@ fun TextSearchResults(
             val resultText = searchResults[index].first
             if (resultText != "") {
                 ListItem(
-                    headlineContent = { Text(resultText) },
+                    content = { Text(resultText) },
                     colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                     modifier = Modifier
                         .clickable {

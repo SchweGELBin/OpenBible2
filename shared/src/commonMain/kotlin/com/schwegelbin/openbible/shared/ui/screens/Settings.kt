@@ -24,6 +24,7 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.rememberRangeSliderState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -90,7 +91,6 @@ import com.schwegelbin.openbible.shared.resources.translation
 import com.schwegelbin.openbible.shared.resources.vertical
 import org.jetbrains.compose.resources.stringResource
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(
     onNavigateToRead: () -> Unit,
@@ -367,10 +367,13 @@ fun FontSizeSlider() {
     val context = getContext()
     val sliderPosition = remember { mutableStateOf(getFontSize(context)) }
     RangeSlider(
-        value = sliderPosition.value,
-        steps = 9,
+        state = rememberRangeSliderState(
+            sliderPosition.value.start,
+            sliderPosition.value.endInclusive,
+            9,
+            1f..2f
+        ),
         onValueChange = { range -> sliderPosition.value = range },
-        valueRange = 1f..2f,
         onValueChangeFinished = { saveFontSize(context, sliderPosition.value) },
     )
 }
