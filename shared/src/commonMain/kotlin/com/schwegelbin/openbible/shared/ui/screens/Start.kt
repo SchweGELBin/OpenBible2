@@ -120,7 +120,7 @@ fun StartScreen(onNavigateToRead: () -> Unit) {
                     textAlign = TextAlign.Center,
                     modifier = Modifier.align(Alignment.CenterHorizontally),
                 )
-                val (translation, _, _) = getSelection(context, false)
+                val [translation, _, _] = getSelection(context, false)
                 Loading(
                     onLoaded = { onNavigateToRead() },
                     file = getTranslationPath(context, translation)

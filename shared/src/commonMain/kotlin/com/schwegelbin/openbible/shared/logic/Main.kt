@@ -46,8 +46,8 @@ fun checkSelection(
     context: Any?,
     selection: Triple<String, Int, Int>
 ): Triple<String, Int, Int> {
-    var (abbrev, book, chapter) = selection
-    val (books, chapters) = getCount(context, abbrev, book)
+    var [abbrev, book, chapter] = selection
+    val [books, chapters] = getCount(context, abbrev, book)
     if (book > books) {
         book = 0
         chapter = 0
@@ -128,9 +128,9 @@ fun turnChapter(
     isSplitScreen: Boolean,
     onNavigateToRead: () -> Unit
 ) {
-    var (translation, book, chapter) = getSelection(context, isSplitScreen)
+    var [translation, book, chapter] = getSelection(context, isSplitScreen)
     if (next) {
-        val (bookCount, chapterCount) = getCount(context, translation, book)
+        val [bookCount, chapterCount] = getCount(context, translation, book)
         if (chapter < chapterCount) {
             chapter++
             onNavigateToRead()
@@ -167,7 +167,7 @@ fun sanitizeAbbrev(abbrev: String?): String = abbrev?.replace(Regex("[^a-zA-Z0-9
 fun searchText(context: Any?, query: String, abbrev: String): List<Triple<String, Int, Int>> {
     val result = mutableListOf(Triple("", -1, -1))
     val bible = getBible(getTranslationPath(context, abbrev)) ?: return result
-    val (inclusions, exclusions) = splitSearchQuery(query)
+    val [inclusions, exclusions] = splitSearchQuery(query)
     bible.books.forEachIndexed { bookIndex, book ->
         book.chapters.forEachIndexed { chapterIndex, chapter ->
             chapter.verses.forEach { (name, _, text) ->

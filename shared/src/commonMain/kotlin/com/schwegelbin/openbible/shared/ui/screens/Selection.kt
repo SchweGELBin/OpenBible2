@@ -73,7 +73,6 @@ import com.schwegelbin.openbible.shared.ui.screens.BibleCache.getBible
 import org.jetbrains.compose.resources.stringResource
 import java.io.File
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SelectionScreen(
     onNavigateToRead: () -> Unit,
@@ -257,7 +256,7 @@ fun Selection(onNavigateToRead: () -> Unit, isSplitScreen: Boolean, initialIndex
                                         modifier = Modifier.fillMaxWidth(),
                                         onClick = {
                                             book.intValue = i + j
-                                            val (_, chapterCount) = getCount(
+                                            val [_, chapterCount] = getCount(
                                                 context,
                                                 translation.value,
                                                 book.intValue
@@ -299,7 +298,7 @@ fun Selection(onNavigateToRead: () -> Unit, isSplitScreen: Boolean, initialIndex
                     .fillMaxWidth()
                     .verticalScroll(rememberScrollState())
             ) {
-                val (_, num) = getCount(context, translation.value, book.intValue)
+                val [_, num] = getCount(context, translation.value, book.intValue)
                 val buttonsPerRow = 4
 
                 for (i in 0..num step buttonsPerRow) {
@@ -351,7 +350,7 @@ fun ListTranslationsPart(
 ) {
     val names = list.map { it.nameWithoutExtension }
     if (translations != null) {
-        translations.forEach { (lang, translations) ->
+        translations.forEach { [lang, translations] ->
             if ((showInstalled && translations.any { names.contains(it.abbreviation) }) || !showInstalled) {
                 Text(
                     text = "$lang - ${getLanguageName(lang)}",

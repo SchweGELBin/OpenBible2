@@ -53,7 +53,7 @@ fun getColorScheme(context: Any?): Pair<ThemeOption, SchemeOption> {
 }
 
 fun getColorSchemeInt(context: Any?, isTheme: Boolean): Int {
-    val (theme, scheme) = getColorScheme(context)
+    val [theme, scheme] = getColorScheme(context)
     if (isTheme) return when (theme) {
         ThemeOption.System -> 0
         ThemeOption.Light -> 1
@@ -134,7 +134,7 @@ fun saveSelection(
     isSplitScreen: Boolean
 ): Triple<String, Int, Int> {
     val savedSelection = getSelection(context, isSplitScreen)
-    val (newTranslation, newBook, newChapter) = checkSelection(
+    val [newTranslation, newBook, newChapter] = checkSelection(
         context,
         Triple(
             translation ?: savedSelection.first,

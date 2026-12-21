@@ -15,7 +15,7 @@ import com.schwegelbin.openbible.shared.ui.theme.OpenBibleTheme
 @Composable
 fun MainApp() {
     val systemDarkTheme = isSystemInDarkTheme()
-    var (darkTheme, dynamicColor, amoled) = getMainThemeOptions(getContext())
+    var [darkTheme, dynamicColor, amoled] = getMainThemeOptions(getContext())
     if (darkTheme == null) darkTheme = systemDarkTheme
 
     val isDarkTheme = remember { mutableStateOf(darkTheme) }

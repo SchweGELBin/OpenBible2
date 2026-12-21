@@ -64,7 +64,7 @@ fun getChapter(
 fun getMainThemeOptions(
     context: Any?, themeOption: ThemeOption? = null, schemeOption: SchemeOption? = null
 ): Triple<Boolean?, Boolean, Boolean> {
-    var (theme, scheme) = getColorScheme(context)
+    var [theme, scheme] = getColorScheme(context)
 
     if (themeOption != null) theme = themeOption
     if (schemeOption != null) scheme = schemeOption
@@ -233,7 +233,7 @@ fun getReadSelection(
     onNavigateToStart: () -> Unit,
     isSplitScreen: Boolean
 ): Triple<String, Int, Int> {
-    var (abbrev, book, chapter) = getSelection(context, isSplitScreen)
+    var [abbrev, book, chapter] = getSelection(context, isSplitScreen)
     if (!getTranslation(context, abbrev).exists() ||
         getBible(getTranslationPath(context, abbrev)) == null
     ) {

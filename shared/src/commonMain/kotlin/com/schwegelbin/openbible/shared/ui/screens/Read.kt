@@ -67,7 +67,6 @@ import org.jetbrains.compose.resources.stringResource
 import kotlin.math.max
 import kotlin.math.min
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ReadScreen(
     onNavigateToBookmarks: () -> Unit,
@@ -131,10 +130,10 @@ fun ReadCard(
     val context = getContext()
     val selection =
         remember { mutableStateOf(getReadSelection(context, onNavigateToStart, isSplitScreen)) }
-    val (abbrev, book, chapter) = selection.value
+    val [abbrev, book, chapter] = selection.value
     val showVerseNumbers = remember { mutableStateOf(getShowVerseNumbers(context)) }
     val textAlignment = getTextAlignment(context)
-    val (translationName, chapterName, text) = getChapter(
+    val [translationName, chapterName, text] = getChapter(
         context,
         abbrev,
         book,

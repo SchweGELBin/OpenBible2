@@ -66,7 +66,7 @@ fun SearchScreen(onNavigateToRead: () -> Unit) {
             )
             TextSearchResults(
                 results.value,
-            ) { (book, chapter) ->
+            ) { [book, chapter] ->
                 if (book >= 0 && chapter >= 0) saveSelection(
                     context,
                     book = book,

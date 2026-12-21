@@ -19,7 +19,6 @@ import com.schwegelbin.openbible.shared.resources.bookmarks
 import com.schwegelbin.openbible.shared.resources.close
 import org.jetbrains.compose.resources.stringResource
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BookmarksScreen(onNavigateToRead: () -> Unit) {
     Scaffold(topBar = {
