@@ -1,0 +1,5 @@
+Åtgärdade formateringen i Youngs bokstavliga översättning
+Åtgärdade dokument återställning
+
+Uppdaterad tysk översättning (av @Kachelkaiser)
+Uppdaterad svensk översättning (av @bittin)
